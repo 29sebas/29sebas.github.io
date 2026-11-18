@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sebastián Seguro | Desarrollo de software</title>
+  <meta name="description" content="Portafolio de Sebastián Seguro Gutiérrez: desarrollo web full stack con Node.js, Express y Supabase.">
+
+  <!-- Fuentes de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== MENÚ ===================== -->
+  <header class="menu">
+    <a href="#inicio" class="logo">SS</a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== PORTADA ===================== -->
+    <section id="inicio" class="portada">
+      <p class="saludo">Hola, soy</p>
+      <h1>Sebastián Seguro Gutiérrez</h1>
+      <p class="rol">Desarrollo aplicaciones web de principio a fin, desde la interfaz hasta el servidor y la base de datos. Me gusta construir productos con una identidad clara que la gente quiera usar.</p>
+      <div class="botones">
+        <a href="#proyectos" class="boton">Ver mis proyectos</a>
+        <a href="hoja-de-vida.pdf" class="boton boton-secundario" target="_blank">Descargar hoja de vida</a>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE MÍ ===================== -->
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Soy aprendiz del Tecnólogo en Análisis y Desarrollo de Software del SENA, en el Centro Tecnológico del Mobiliario. Mi proyecto formativo es RAUHN, una tienda en línea de acceso privado que desarrollé con mi equipo usando Node.js, Express y Supabase. Me interesa el desarrollo full stack y el diseño de interfaces. Busco mi etapa práctica en un equipo donde pueda aportar y seguir aprendiendo.</p>
+    </section>
+
+    <!-- ===================== PROYECTOS ===================== -->
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <div class="proyectos">
+
+        <!-- ---------- PROYECTO 1: RAUHN ---------- -->
+        <article class="proyecto">
+          <div class="carrusel">
+            <img src="img/rauhn-acceso.svg" alt="Portada de RAUHN con el botón para solicitar acceso" class="activa">
+            <img src="img/rauhn-drops.svg" alt="Catálogo de RAUHN organizado por drops">
+            <img src="img/rauhn-carrito.svg" alt="Carrito de RAUHN con tallas y botón para hacer el pedido">
+            <button class="flecha anterior" aria-label="Imagen anterior">‹</button>
+            <button class="flecha siguiente" aria-label="Imagen siguiente">›</button>
+          </div>
+          <div class="info">
+            <p class="tipo">Proyecto formativo · SENA</p>
+            <h3>RAUHN</h3>
+            <p><strong>Problema:</strong> las marcas de streetwear que lanzan colecciones limitadas venden por redes sociales; cualquiera compra, los pedidos se manejan a mano y la marca pierde exclusividad.</p>
+            <p><strong>Solución:</strong> una tienda en línea de acceso privado: el usuario solicita acceso, el administrador lo aprueba y, ya adentro, compra por drops con talla, carrito, favoritos y pedidos.</p>
+            <p><strong>Mi parte:</strong> lideré el desarrollo. Construí el backend en Express, la conexión con Supabase, el flujo de invitaciones con correos de activación y la tienda con carrito y pedidos.</p>
+            <ul class="etiquetas">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>Supabase</li><li>PostgreSQL</li><li>Resend</li>
+            </ul>
+            <div class="enlaces">
+              <a href="https://rauhn-frontend.vercel.app" target="_blank">Ver demo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ---------- PROYECTO 2: ESTE PORTAFOLIO ---------- -->
+        <article class="proyecto">
+          <div class="carrusel">
+            <img src="img/portafolio-1.svg" alt="Portada de este portafolio" class="activa">
+            <img src="img/portafolio-2.svg" alt="Portafolio publicado con Git y GitHub Pages">
+            <button class="flecha anterior" aria-label="Imagen anterior">‹</button>
+            <button class="flecha siguiente" aria-label="Imagen siguiente">›</button>
+          </div>
+          <div class="info">
+            <p class="tipo">Proyecto personal</p>
+            <h3>Este portafolio</h3>
+            <p><strong>Problema:</strong> necesitaba mostrar mi trabajo en un solo enlace para mi hoja de vida.</p>
+            <p><strong>Solución:</strong> un sitio publicado con GitHub Pages, adaptado al celular.</p>
+            <p><strong>Mi parte:</strong> lo personalicé con la paleta negra y dorada de RAUHN, agregué mis proyectos y lo publiqué con Git.</p>
+            <ul class="etiquetas"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>GitHub Pages</li></ul>
+            <div class="enlaces">
+              <a href="https://github.com/29sebas/29sebas.github.io" target="_blank">Código</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== HABILIDADES ===================== -->
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <div class="grupo">
+        <h3>Lo que uso</h3>
+        <ul class="etiquetas grandes">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>Supabase</li><li>PostgreSQL</li><li>Git y GitHub</li>
+        </ul>
+      </div>
+      <div class="grupo">
+        <h3>Cómo trabajo</h3>
+        <ul class="etiquetas grandes">
+          <li>Trabajo en equipo</li><li>Liderazgo técnico</li><li>Diseño de interfaces</li><li>Aprendo rápido</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Tienes una vacante de práctica o un proyecto? Escríbeme.</p>
+      <div class="enlaces contacto">
+        <a href="mailto:sebastianseguro29@gmail.com">sebastianseguro29@gmail.com</a>
+        <a href="https://github.com/29sebas" target="_blank">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="anio"></span> Sebastián Seguro Gutiérrez · Hecho con HTML, CSS y JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
